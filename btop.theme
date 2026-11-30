@@ -1,0 +1,94 @@
+# Paros — btop theme
+# Main background, empty = transparent (inherits terminal bg #131110)
+theme[main_bg]=""
+
+# Main text color (Linen)
+theme[main_fg]="#F2EEE6"
+
+# Title color for boxes
+theme[title]="#8D8D8D"
+
+# Highlight color for keyboard shortcuts (Yellow accent)
+theme[hi_fg]="#E3CFA5"
+
+# Background color of selected item in processes box (Ink, raised)
+theme[selected_bg]="#373533"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F2EEE6"
+
+# Color of inactive/disabled text (Ash, muted)
+theme[inactive_fg]="#96918C"
+
+# Color of text appearing on top of graphs (Grey)
+theme[graph_text]="#8D8D8D"
+
+# Background color of the percentage meters
+theme[meter_bg]="#2E2C2A"
+
+# Misc colors for processes box (Marble grey, accent 2)
+theme[proc_misc]="#C1BDB8"
+
+# CPU, Memory, Network, Proc box outline colors (CPU carries the Yellow accent)
+theme[cpu_box]="#C1BDB8"
+theme[mem_box]="#C1BDB8"
+theme[net_box]="#C1BDB8"
+theme[proc_box]="#C1BDB8"
+
+# Box divider line and small boxes line color (Ink, raised)
+theme[div_line]="#373533"
+
+# Temperature graph (marble grey -> yellow -> red = heat)
+theme[temp_start]="#C1BDB8"
+theme[temp_mid]="#E3CFA5"
+theme[temp_end]="#D68A83"
+
+# CPU load graph (ash -> marble grey -> yellow)
+theme[cpu_start]="#7D7A75"
+theme[cpu_mid]="#C1BDB8"
+theme[cpu_end]="#E3CFA5"
+
+# Mem/Disk free meter (deep ink -> ash -> marble grey)
+theme[free_start]="#4A4745"
+theme[free_mid]="#7D7A75"
+theme[free_end]="#C1BDB8"
+
+# Mem/Disk cached meter (ash -> marble grey -> grey)
+theme[cached_start]="#7D7A75"
+theme[cached_mid]="#C1BDB8"
+theme[cached_end]="#8D8D8D"
+
+# Mem/Disk available meter (deep ink -> ash -> marble grey)
+theme[available_start]="#4A4745"
+theme[available_mid]="#7D7A75"
+theme[available_end]="#C1BDB8"
+
+# Mem/Disk used meter (marble grey -> yellow -> red = filling up)
+theme[used_start]="#C1BDB8"
+theme[used_mid]="#E3CFA5"
+theme[used_end]="#D68A83"
+
+# Download graph (ash -> marble grey -> grey)
+theme[download_start]="#7D7A75"
+theme[download_mid]="#C1BDB8"
+theme[download_end]="#8D8D8D"
+
+# Upload graph (ash -> marble grey -> yellow)
+theme[upload_start]="#7D7A75"
+theme[upload_mid]="#C1BDB8"
+theme[upload_end]="#E3CFA5"
+
+# Process box gradient (ash -> grey -> yellow)
+theme[process_start]="#7D7A75"
+theme[process_mid]="#8D8D8D"
+theme[process_end]="#E3CFA5"
+
+# Graph gradient ramp (bg -> marble grey -> marble)
+theme[gradient_color_0]="#131110"
+theme[gradient_color_1]="#161B2A"
+theme[gradient_color_2]="#2E2C2A"
+theme[gradient_color_3]="#4A4745"
+theme[gradient_color_4]="#7D7A75"
+theme[gradient_color_5]="#C1BDB8"
+theme[gradient_color_6]="#8D8D8D"
+theme[gradient_color_7]="#F2EEE6"

@@ -1,0 +1,147 @@
+# Omarchy 4 shell surfaces for Paros (Dos Moos's structure). This file replaces the shell.toml
+# Omarchy would generate from colors.toml, so it lists every section; keys left
+# out fall back to the shell's defaults. The Waybar, Walker, Mako, SwayOSD and
+# Hyprlock files are only read by Omarchy 3.8.x.
+
+[bar]
+background = "#131110"
+background-alpha = 1.0
+text = "#F2EEE6"
+active = "#8D8D8D"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "#8D8D8D"
+active-border-foreground = "#F2EEE6"
+
+[controls]
+normal-color = "#F2EEE6"
+normal-fill-alpha = 0.04
+normal-border-width = 1
+normal-border-alpha = 0.30
+
+hover-cursor-color = "#C1BDB8"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.48
+
+focus-color = "#C1BDB8"
+focus-fill-alpha = 0.10
+focus-border-width = 1
+focus-border-alpha = 0.82
+
+selected-color = "#C1BDB8"
+selected-fill-alpha = 0.18
+selected-border-width = 1
+selected-border-alpha = 0.56
+
+pressed-color = "#C1BDB8"
+pressed-fill-alpha = 0.22
+selection-color = "#C1BDB8"
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+xs = 2
+md = 4
+control-padding-y = 5
+panel-padding = 10
+
+[font]
+base-size = 12
+heading = 16
+icon-large = 18
+
+[popups]
+background = "#131110"
+background-alpha = 0.93
+text = "#F2EEE6"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 1
+
+[tooltip]
+background = "#131110"
+background-alpha = 0.93
+text = "#F2EEE6"
+border = "#4A4745"
+border-alpha = 1.0
+border-width = 1
+
+[notifications]
+background = "#131110"
+background-alpha = 0.93
+text = "#F2EEE6"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 1
+countdown = "#C1BDB8"
+
+[launcher]
+background = "#131110"
+background-alpha = 0.96
+text = "#F2EEE6"
+border = "#4A4745"
+border-alpha = 1.0
+border-width = 1.5
+scrim = "#131110"
+scrim-alpha = 0.0
+selected-background = "#C1BDB8"
+selected-background-alpha = 0.22
+selected-text = "#F2EEE6"
+selected-border = "#C1BDB8"
+selected-border-alpha = 0.70
+selected-border-width = 1
+
+[menu]
+background = "#131110"
+background-alpha = 0.96
+text = "#F2EEE6"
+border = "#4A4745"
+border-alpha = 1.0
+border-width = 1.5
+scrim = "#131110"
+scrim-alpha = 0.0
+selected-background = "#C1BDB8"
+selected-background-alpha = 0.22
+selected-text = "#F2EEE6"
+selected-border = "#C1BDB8"
+selected-border-alpha = 0.70
+selected-border-width = 1
+
+[polkit]
+background = "#131110"
+background-alpha = 0.93
+text = "#F2EEE6"
+text-error = "#D68A83"
+border = "hyprland.active-border"
+border-error = "#D68A83"
+border-alpha = 1.0
+border-width = 1
+scrim = "#131110"
+scrim-alpha = 0.5
+accent = "#C1BDB8"
+
+[lock]
+background = "#131110"
+background-alpha = 0.55
+text = "#F2EEE6"
+placeholder = "#F2EEE6B3"
+text-error = "#D68A83"
+border = "hyprland.active-border"
+border-active = "#C1BDB8"
+border-error = "#D68A83"
+border-alpha = 1.0
+border-width = 1
+selection = "#C1BDB8"
+selection-alpha = 0.45
+
+[image-picker]
+text = "#F2EEE6"
+selected-border = "#C1BDB8"
+selected-border-alpha = 1.0
+unselected-border = "#F2EEE6"
+unselected-border-alpha = 0.28

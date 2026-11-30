@@ -1,0 +1,64 @@
+# UI Colors (extended) — Paros: black ink on marble, in Vantablack greys, on Dos Moos's structure
+accent = "#8D8D8D"
+cursor = "#8D8D8D"
+
+# Primary colors
+foreground = "#F2EEE6"
+background = "#131110"
+
+# Selection colors: graphite under marble text
+selection_foreground = "#F2EEE6"
+selection_background = "#413C38"
+
+mode = "dark"
+
+selection = "#413C38"
+muted = "#96918C"
+
+hyprland_active_border = "rgb(8D8D8D)"
+hyprland_inactive_border = "rgb(373533)"
+
+dark_background = "#131110"
+darker_background = "#0C0B0A"
+lighter_background = "#1E1C1B"
+
+dark_foreground = "#C1BDB8"
+light_foreground = "#F9F6F1"
+bright_foreground = "#F2EEE6"
+
+red = "#D68A83"
+yellow = "#E3CFA5"
+orange = "#D8B494"
+green = "#A6C1A0"
+cyan = "#9BC1C2"
+blue = "#8BA2B7"
+magenta = "#BD96AB"
+purple = "#A79DBC"
+brown = "#9A887A"
+
+bright_red = "#E79992"
+bright_yellow = "#F4DFB5"
+bright_green = "#B6D1B0"
+bright_cyan = "#ABD1D2"
+bright_blue = "#9AB2C7"
+bright_magenta = "#CDA5BB"
+
+# Normal colors (ANSI 0-7)
+color0 = "#131110"
+color1 = "#D68A83"
+color2 = "#A6C1A0"
+color3 = "#E3CFA5"
+color4 = "#8BA2B7"
+color5 = "#BD96AB"
+color6 = "#9BC1C2"
+color7 = "#D4D0CA"
+
+# Bright colors (ANSI 8-15)
+color8 = "#4A4745"
+color9 = "#E79992"
+color10 = "#B6D1B0"
+color11 = "#F4DFB5"
+color12 = "#9AB2C7"
+color13 = "#CDA5BB"
+color14 = "#ABD1D2"
+color15 = "#F2EEE6"
