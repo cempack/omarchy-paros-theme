@@ -28,12 +28,16 @@ the background.
 
 ## Backgrounds
 
-| File | What moves |
-| --- | --- |
-| `0-sunset-loop.mp4` | The sun path on the sea twinkles dot by dot, swells roll in toward the cliff, clouds drift, gulls cross. 40 s seamless loop. |
-| `1-temple-loop.mp4` | Glare shimmers on the water, the sea swells, clouds drift past the temple. 40 s seamless loop. |
-| `2-sunset.webp` | Still, with an intro that blooms the print out of black ink. |
-| `3-temple.webp` | Still, with an intro that blooms the print from the light. |
+| Background | Intro | Loop |
+| --- | --- | --- |
+| `0-sunset` | Blooms the print out of black ink. | The sun path on the sea twinkles dot by dot, swells roll in toward the cliff, clouds drift, gulls cross. |
+| `1-temple` | Blooms the print from the light. | Glare shimmers on the water, the sea swells, clouds drift past the temple. |
+
+Each background follows Omarchy 4.6's layout. The still is
+`backgrounds/<name>.webp`, the intro is `backgrounds/intros/<name>.mp4` and the
+40 s seamless loop is `backgrounds/loops/<name>.mp4`. The intro plays once and
+then hands off to the loop. On battery, Omarchy shows the still instead of the
+loop. A loop's first frame matches its still, so the handoff is invisible.
 
 The halftone dots stay on the print's screen and only change size, so the
 scene moves the way the print would if it could. The top of each sky is soft
