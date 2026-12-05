@@ -1,7 +1,6 @@
 # Omarchy 4 shell surfaces for Paros (Dos Moos's structure). This file replaces the shell.toml
 # Omarchy would generate from colors.toml, so it lists every section; keys left
-# out fall back to the shell's defaults. The Waybar, Walker, Mako, SwayOSD and
-# Hyprlock files are only read by Omarchy 3.8.x.
+# out fall back to the shell's defaults.
 
 [bar]
 background = "#131110"

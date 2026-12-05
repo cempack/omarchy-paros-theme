@@ -54,17 +54,13 @@ corners, shadows and borderless windows (`hyprland.lua`) and the Neovim colours
 (`neovim.lua`) only apply from a local copy:
 
 ```bash
-git clone https://github.com/cempack/omarchy-paros-theme ~/.config/omarchy/themes/paros
+git clone --depth 1 https://github.com/cempack/omarchy-paros-theme ~/.config/omarchy/themes/paros
+rm -rf ~/.config/omarchy/themes/paros/.git
 omarchy theme set paros
 ```
 
-## Unlock screen
-
-`unlock.png` sets the boot unlock screen in Dos Moos's layout: the Omarchy
-wordmark above the cape, its temple and the sun on the sea. Pick it from the
-Unlock menu.
-
-![Unlock screen](preview-unlock.png)
+Removing `.git` matters: Omarchy treats any theme folder that has one as
+installed from a repo.
 
 ## Credits
 
